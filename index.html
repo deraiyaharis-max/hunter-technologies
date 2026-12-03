@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUNTER Technologies | Premium Solutions</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #111;
+    border-bottom: 1px solid #b89545;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #d6b45c;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d6b45c;
+}
+
+ .hero {
+    min-height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: radial-gradient(circle, #292012, #080808 65%);
+}
+
+
+.hero small {
+    color: #d6b45c;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 75px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d6b45c;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.btn {
+    margin-top: 35px;
+    padding: 16px 35px;
+    background: #d6b45c;
+    color: black;
+    border: none;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 90px 8%;
+    text-align: center;
+}
+
+.section-title {
+    color: #d6b45c;
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #999;
+    margin-bottom: 45px;
+    line-height: 1.7;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background: #141414;
+    border: 1px solid #383020;
+    padding: 40px 25px;
+    width: 270px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #d6b45c;
+}
+
+.card h3 {
+    color: #d6b45c;
+    margin-bottom: 18px;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 1.7;
+}
+
+.about {
+    background: #111;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #aaa;
+    line-height: 2;
+}
+
+.contact p {
+    color: #aaa;
+    margin: 15px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111;
+    color: #888;
+    border-top: 1px solid #40351e;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 65px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HUNTER TECHNOLOGIES</div>
+
+    <nav>
+        
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="services.html">SERVICES</a>
+    <a href="team.html">OUR TEAM</a>
+    <a href="portfolio.html">PORTFOLIO</a>
+    <a href="careers.html">CAREERS</a>
+    <a href="testimonials.html">REVIEWS</a>
+    <a href="pricing.html">PRICING</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">CONTACT</a>
+
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <small>INNOVATION • TECHNOLOGY • EXCELLENCE</small>
+
+    <h1>WELCOME TO <span>HUNTER</span></h1>
+
+    <p>
+        We create powerful digital experiences,
+        intelligent software and innovative
+        technology for tomorrow.
+    </p>
+
+    <a href="#services" class="btn">EXPLORE OUR SERVICES</a>
+</div>
+
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+
+    <p class="subtitle">
+        Premium technology solutions for modern businesses.
+    </p>
+
+    <div class="services">
+
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern, professional and responsive websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>Software Development</h3>
+            <p>Custom software designed for business needs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Smart AI solutions and intelligent automation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cloud Solutions</h3>
+            <p>Modern cloud technology and digital infrastructure.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="section-title">About HUNTER</h2>
+
+    <p>
+        HUNTER Technologies is a technology company
+        concept focused on innovation, creativity
+        and digital excellence. Our vision is to
+        build powerful solutions for the future.
+    </p>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Let's Connect</h2>
+
+    <p class="subtitle">
+        Have a project idea? Let's build something great.
+    </p>
+
+    <a href="mailto:YOUR-EMAIL@example.com" class="btn">
+        CONTACT US
+    </a>
+</section>
+
+<footer>
+    © 2026 HUNTER Technologies. All Rights Reserved.
+</footer>
+
+</body>
+</html>

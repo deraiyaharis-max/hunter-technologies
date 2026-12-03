@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | HUNTER Technologies</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #111;
+    border-bottom: 1px solid #b89545;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #d6b45c;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d6b45c;
+}
+
+.hero {
+    padding: 90px 20px;
+    text-align: center;
+    background: radial-gradient(circle, #292012, #080808 65%);
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 65px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #d6b45c;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+section {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 550px;
+    margin: auto;
+    background: #141414;
+    border: 1px solid #383020;
+    padding: 35px;
+    border-radius: 8px;
+}
+
+.contact-box h2 {
+    color: #d6b45c;
+    margin-bottom: 25px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    background: #080808;
+    border: 1px solid #40351e;
+    color: white;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+button {
+    padding: 14px 30px;
+    background: #d6b45c;
+    color: black;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: white;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111;
+    color: #888;
+    border-top: 1px solid #40351e;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">HUNTER TECHNOLOGIES</div>
+
+    <nav>
+        
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="services.html">SERVICES</a>
+    <a href="team.html">OUR TEAM</a>
+    <a href="portfolio.html">PORTFOLIO</a>
+    <a href="careers.html">CAREERS</a>
+    <a href="testimonials.html">REVIEWS</a>
+    <a href="pricing.html">PRICING</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">CONTACT</a>
+    
+</nav>
+</header>
+
+<div class="hero">
+    <h1>CONTACT <span>US</span></h1>
+    <p>Let's Build Something Amazing Together.</p>
+</div>
+
+<section>
+    <div class="contact-box">
+        <h2>GET IN TOUCH</h2>
+
+        <form action="mailto:YOUR-EMAIL@example.com"
+              method="post" enctype="text/plain">
+
+            <input type="text" name="Name"
+                   placeholder="Your Name" required>
+
+            <input type="email" name="Email"
+                   placeholder="Your Email" required>
+
+            <textarea name="Message"
+                      placeholder="Your Message"
+                      required></textarea>
+
+            <button type="submit">SEND MESSAGE</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 HUNTER Technologies. All Rights Reserved.
+</footer>
+
+</body>
+</html>

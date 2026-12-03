@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | HUNTER Technologies</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080808;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #111;
+            padding: 22px;
+            text-align: center;
+            border-bottom: 2px solid #b89545;
+        }
+
+        header h2 {
+            color: #d6b45c;
+            margin-bottom: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #d6b45c;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 70px 20px;
+            background: radial-gradient(circle, #292012, #080808 65%);
+        }
+
+        .hero h1 {
+            color: #d6b45c;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        .portfolio {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .portfolio h2 {
+            color: #d6b45c;
+            font-size: 30px;
+            margin-bottom: 35px;
+        }
+
+        .project-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .project {
+            background: #151515;
+            border: 1px solid #b89545;
+            border-radius: 12px;
+            padding: 30px 20px;
+            width: 280px;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 15px #d6b45c33;
+        }
+
+        .project .number {
+            font-size: 35px;
+            color: #d6b45c;
+            margin-bottom: 15px;
+        }
+
+        .project h3 {
+            color: #d6b45c;
+            margin-bottom: 12px;
+        }
+
+        .project p {
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 22px;
+            border-top: 1px solid #b89545;
+            color: #aaa;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>HUNTER Technologies</h2>
+
+    <nav>
+        
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+    <a href="services.html">SERVICES</a>
+    <a href="team.html">OUR TEAM</a>
+    <a href="portfolio.html">PORTFOLIO</a>
+    <a href="careers.html">CAREERS</a>
+    <a href="testimonials.html">REVIEWS</a>
+    <a href="pricing.html">PRICING</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">CONTACT</a>
+
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Our Portfolio</h1>
+    <p>Explore our work, creativity and digital solutions.</p>
+</section>
+
+<section class="portfolio">
+    <h2>Our Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project">
+            <div class="number">01</div>
+            <h3>Business Website</h3>
+            <p>A modern website design for businesses and companies.</p>
+        </div>
+
+        <div class="project">
+            <div class="number">02</div>
+            <h3>Software System</h3>
+            <p>Smart software solutions for everyday business needs.</p>
+        </div>
+
+        <div class="project">
+            <div class="number">03</div>
+            <h3>AI Assistant</h3>
+            <p>An intelligent assistant concept using AI technology.</p>
+        </div>
+
+        <div class="project">
+            <div class="number">04</div>
+            <h3>Mobile App</h3>
+            <p>A user-friendly mobile application concept.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 HUNTER Technologies. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
